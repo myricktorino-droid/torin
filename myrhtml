@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Myrick Torino Portfolio</title>
+</head>
+<body>
+  <header>
+    <h1>Myrick Torino</h1>
+    <p>CRM & Digital Operations Consultant</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>I specialize in multi-channel campaign execution, publishing QA, and compliance workflows.</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <ul>
+      <li>Notion Portfolio Templates</li>
+      <li>Banner Deployment Workflow</li>
+      <li>Compliance-Aligned Publishing</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Contact: myrick@email.com</p>
+  </footer>
+</body>
+
+
+</html>
